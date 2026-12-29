@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.venv/
+venv/
+
+# Secrets & local env
+.env
+
+# Runtime database & uploaded user images
+data/roadguard.db
+data/roadguard.db-*
+data/uploads/*
+!data/uploads/.gitkeep
+
+# Large model weights
+models/*.pt
+models/*.onnx
+models/*.pth
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
